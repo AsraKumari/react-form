@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Form Component renders correctly and matches snapshot 1`] = `
+<div>
+  <div
+    style="max-width: 400px; margin: 40px auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"
+  >
+    <h2
+      style="text-align: center; margin-bottom: 20px;"
+    >
+      Subscribe to Newsletter
+    </h2>
+    <form
+      novalidate=""
+    >
+      <div
+        style="margin-bottom: 15px;"
+      >
+        <label
+          for="email"
+          style="display: block; margin-bottom: 5px;"
+        >
+          Email Address
+        </label>
+        <input
+          id="email"
+          name="email"
+          placeholder="your.email@example.com"
+          style="width: 100%; padding: 8px; box-sizing: border-box; border-radius: 4px; border: 1px solid #ccc;"
+          type="email"
+          value=""
+        />
+      </div>
+      <button
+        style="width: 100%; padding: 10px; background-color: rgb(0, 123, 255); color: white; border-radius: 4px; cursor: pointer; opacity: 1;"
+        type="submit"
+      >
+        Submit
+      </button>
+    </form>
+  </div>
+</div>
+`;
